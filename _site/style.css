@@ -1,23 +1,23 @@
 :root {
-    --bg-primary: #1b1230;
-    --bg-secondary: #2a1a46;
-    --bg-card: #2f1f4f;
-    --text-primary: #fbf7ff;
-    --text-secondary: #dfd2f2;
-    --text-tertiary: #bda8db;
-    --border-color: #5f4b88;
-    --accent-color: #7c55cc;
-    --accent-soft: #e2d4ff;
-    --ui-grad-start: #5a34b3;
-    --ui-grad-mid: #7c55cc;
-    --ui-grad-end: #ae8bf0;
-    --ui-hover-start: #6640c0;
-    --ui-hover-mid: #8860da;
-    --ui-hover-end: #b899f3;
-    --ui-shadow-color: rgba(90, 52, 179, 0.45);
-    --panel-overlay: rgba(50, 33, 82, 0.94);
-    --shadow-sm: 0 4px 16px rgba(0, 0, 0, 0.35);
-    --shadow-md: 0 12px 30px rgba(0, 0, 0, 0.45);
+    --bg-primary: #140022;
+    --bg-secondary: #14002f;
+    --bg-card: #1a0d24;
+    --text-primary: #ffffff;
+    --text-secondary: #f3f1ff;
+    --text-tertiary: #d7d1ef;
+    --border-color: #4b3f86;
+    --accent-color: #6f59bf;
+    --accent-soft: #d8ccff;
+    --ui-grad-start: #3a2a77;
+    --ui-grad-mid: #523c9a;
+    --ui-grad-end: #7158c2;
+    --ui-hover-start: #3c2a6d;
+    --ui-hover-mid: #563c97;
+    --ui-hover-end: #7860c0;
+    --ui-shadow-color: rgba(34, 22, 72, 0.62);
+    --panel-overlay: rgba(21, 10, 30, 0.96);
+    --shadow-sm: 0 8px 24px rgba(0, 0, 0, 0.62);
+    --shadow-md: 0 18px 40px rgba(0, 0, 0, 0.74);
 }
 
 body.dark-mode {
