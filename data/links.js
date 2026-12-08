@@ -9,8 +9,8 @@ const links = [
         url: "https://www.redbubble.com/people/Noolien/shop"
     },
     {
-        label: "Threads",
-        url: "https://www.threads.com/vnunhardtova"
+        label: "Discord Server",
+        url: "https://discord.gg/FZt8CgGRYU"
     },
     {
         label: "Email",
